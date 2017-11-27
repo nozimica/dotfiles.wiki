@@ -1,1 +1,3 @@
-Welcome to the dotfiles wiki!
+- Vim: Improve plugins list.
+  - Review *unite* and *denite*.
+  - See which ones are more useful: *ctrlp.vim*, *fzf*.
